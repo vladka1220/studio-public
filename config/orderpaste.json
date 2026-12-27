@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "updated": "2026-12-27",
+  "flags": {
+    "campaigns": false,
+    "pro_paywall": false
+  },
+  "pro_free_until": null,
+  "campaigns": []
+}
